@@ -1,7 +1,7 @@
 {
   "name": "weather-app",
   "private": true,
-  "version": "2.6.0",
+  "version": "2.7.0",
   "description": "Self-hosted weather aggregation app with multi-API data, interactive maps, and advanced meteorological stats",
   "type": "module",
   "repository": {
@@ -18,9 +18,9 @@
     "android:apk": "npm run android:sync && cd android && ./gradlew assembleRelease"
   },
   "dependencies": {
-    "@capacitor/android": "^8.6.2",
+    "@capacitor/android": "^8.6.3",
     "@capacitor/app": "^8.1.2",
-    "@capacitor/core": "^8.6.2",
+    "@capacitor/core": "^8.6.3",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.577.0",
     "react": "^19.3.1",
@@ -28,9 +28,9 @@
     "react-leaflet": "^5.0.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.6.2",
+    "@capacitor/cli": "^8.6.3",
     "@eslint/js": "^9.39.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.2.0",
     "eslint": "^9.39.5",
