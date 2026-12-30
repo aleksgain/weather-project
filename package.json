@@ -41,7 +41,7 @@
     "vite-plugin-pwa": "^1.3.0"
   },
   "overrides": {
-    "tar": "^8.1.7",
+    "tar": "^8.2.3",
     "workbox-build": {
       "glob": "^14.0.9"
     }
